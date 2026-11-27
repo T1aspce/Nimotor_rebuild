@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0" DefaultTargets="Build">
+  <PropertyGroup>
+    <ProjectGuid>{F0A7545E-34C8-5350-9774-322464DDF1FC}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <AssemblyName>NiMotor.Application</AssemblyName>
+    <RootNamespace>NiMotor.Application</RootNamespace>
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>..\bin\</OutputPath>
+    <Configuration>Debug</Configuration>
+    <Platform>x64</Platform>
+    <CodePage>65001</CodePage>
+    <LangVersion>5</LangVersion>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AcquisitionCoordinator.cs" />
+    <Compile Include="ExperimentController.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Core\NiMotor.Core.csproj">
+      <Project>{AF2B7397-F4B1-5301-A96B-E6E34A256675}</Project>
+      <Name>NiMotor.Core</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
