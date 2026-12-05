@@ -12,11 +12,29 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NiMotor.WinForms", "WinForm
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NiMotor.Desktop", "Desktop\NiMotor.Desktop.csproj", "{0D771143-3521-510B-875C-7570AB39CCD8}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreTests", "Tests\CoreTests.csproj", "{55991962-E90D-555B-97D8-92D205D7CC2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlowTests", "Tests\FlowTests.csproj", "{727052D7-87F1-5BB3-A632-BF2F0E155E8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesktopTests", "Tests\DesktopTests.csproj", "{8973442D-1FA1-5F2E-B80A-669166E8D24B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UiTests", "Tests\UiTests.csproj", "{DA67832B-A888-50EC-8F12-D670073300EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FieldDataTests", "Tests\FieldDataTests.csproj", "{EBF8D66F-D40B-5B9E-967E-537C40E5F0D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HardwareOnlyTests", "Tests\HardwareOnlyTests.csproj", "{98C291DC-2BF6-5829-AD9E-EA8B08BBDB08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OriginalLayoutTests", "Tests\OriginalLayoutTests.csproj", "{91FCFD2C-777F-492E-8E94-1B899CE32F4E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{91FCFD2C-777F-492E-8E94-1B899CE32F4E}.Debug|x64.ActiveCfg = Debug|x64
+		{91FCFD2C-777F-492E-8E94-1B899CE32F4E}.Debug|x64.Build.0 = Debug|x64
+		{98C291DC-2BF6-5829-AD9E-EA8B08BBDB08}.Debug|x64.ActiveCfg = Debug|x64
+		{98C291DC-2BF6-5829-AD9E-EA8B08BBDB08}.Debug|x64.Build.0 = Debug|x64
 		{AF2B7397-F4B1-5301-A96B-E6E34A256675}.Debug|x64.ActiveCfg = Debug|x64
 		{AF2B7397-F4B1-5301-A96B-E6E34A256675}.Debug|x64.Build.0 = Debug|x64
 		{550DE8A4-527C-5A53-82B0-E66E7A1FEB51}.Debug|x64.ActiveCfg = Debug|x64
@@ -29,5 +47,15 @@ Global
 		{DD86BF91-027A-56BA-8E12-118C1DE48A75}.Debug|x64.Build.0 = Debug|x64
 		{0D771143-3521-510B-875C-7570AB39CCD8}.Debug|x64.ActiveCfg = Debug|x64
 		{0D771143-3521-510B-875C-7570AB39CCD8}.Debug|x64.Build.0 = Debug|x64
+		{55991962-E90D-555B-97D8-92D205D7CC2F}.Debug|x64.ActiveCfg = Debug|x64
+		{55991962-E90D-555B-97D8-92D205D7CC2F}.Debug|x64.Build.0 = Debug|x64
+		{727052D7-87F1-5BB3-A632-BF2F0E155E8D}.Debug|x64.ActiveCfg = Debug|x64
+		{727052D7-87F1-5BB3-A632-BF2F0E155E8D}.Debug|x64.Build.0 = Debug|x64
+		{8973442D-1FA1-5F2E-B80A-669166E8D24B}.Debug|x64.ActiveCfg = Debug|x64
+		{8973442D-1FA1-5F2E-B80A-669166E8D24B}.Debug|x64.Build.0 = Debug|x64
+		{DA67832B-A888-50EC-8F12-D670073300EC}.Debug|x64.ActiveCfg = Debug|x64
+		{DA67832B-A888-50EC-8F12-D670073300EC}.Debug|x64.Build.0 = Debug|x64
+		{EBF8D66F-D40B-5B9E-967E-537C40E5F0D4}.Debug|x64.ActiveCfg = Debug|x64
+		{EBF8D66F-D40B-5B9E-967E-537C40E5F0D4}.Debug|x64.Build.0 = Debug|x64
 	EndGlobalSection
 EndGlobal
