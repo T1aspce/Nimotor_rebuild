@@ -1,0 +1,69 @@
+<Project DefaultTargets="Build" ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildToolsPath)\Microsoft.Common.props" Condition="Exists('$(MSBuildToolsPath)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <ProjectGuid>{78200468-5810-40BC-BBA0-AE7052358B38}</ProjectGuid>
+    <Configuration Condition="'$(Configuration)'==''">Debug</Configuration>
+    <Platform Condition="'$(Platform)'==''">x64</Platform>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>NiMotor</RootNamespace>
+    <AssemblyName>UiChecks</AssemblyName>
+    <OutputPath>..\..\bin\Tests\</OutputPath>
+    <ApplicationManifest>..\..\src\NiMotor\app.manifest</ApplicationManifest>
+    <DebugType Condition="'$(Configuration)'=='Debug'">full</DebugType>
+    <Optimize Condition="'$(Configuration)'=='Release'">true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="UiChecks.cs" />
+    <Compile Include="..\..\src\NiMotor\Acquisition\Acquisition.cs">
+      <Link>Acquisition\Acquisition.cs</Link>
+    </Compile>
+    <Compile Include="..\..\src\NiMotor\Acquisition\AnalogCard.cs">
+      <Link>Acquisition\AnalogCard.cs</Link>
+    </Compile>
+    <Compile Include="..\..\src\NiMotor\Data\Recording.cs">
+      <Link>Data\Recording.cs</Link>
+    </Compile>
+    <Compile Include="..\..\src\NiMotor\Configuration\ExperimentSettings.cs">
+      <Link>Configuration\ExperimentSettings.cs</Link>
+    </Compile>
+    <Compile Include="..\..\src\NiMotor\Forms\ExperimentLogin.cs">
+      <SubType>Form</SubType>
+      <Link>Forms\ExperimentLogin.cs</Link>
+    </Compile>
+    <Compile Include="..\..\src\NiMotor\Forms\ExperimentLogin.Designer.cs">
+      <DependentUpon>ExperimentLogin.cs</DependentUpon>
+      <Link>Forms\ExperimentLogin.Designer.cs</Link>
+    </Compile>
+    <Compile Include="..\..\src\NiMotor\Forms\MainForm.cs">
+      <SubType>Form</SubType>
+      <Link>Forms\MainForm.cs</Link>
+    </Compile>
+    <Compile Include="..\..\src\NiMotor\Forms\MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+      <Link>Forms\MainForm.Designer.cs</Link>
+    </Compile>
+    <Compile Include="..\..\src\NiMotor\Controls\Scope.cs">
+      <SubType>UserControl</SubType>
+      <Link>Controls\Scope.cs</Link>
+    </Compile>
+    <Compile Include="..\..\src\NiMotor\Controls\Scope.Designer.cs">
+      <DependentUpon>Scope.cs</DependentUpon>
+      <Link>Controls\Scope.Designer.cs</Link>
+    </Compile>
+    <None Include="..\..\src\NiMotor\app.manifest">
+      <Link>app.manifest</Link>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
